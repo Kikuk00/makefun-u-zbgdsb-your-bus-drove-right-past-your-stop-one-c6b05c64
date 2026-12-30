@@ -8,6 +8,15 @@ Entry for the make.fun bounty "Your Bus Drove Right Past Your Stop -
 One-Sentence Excuse": the excuse, in the bus's own voice, for sailing
 past a waving rider.
 
+## How it works
+
+`main.py` (Python 3 standard library only) writes one sentence to
+`/output/entry.txt`. The bus admits it saw the wave — and the grocery
+bag sawing into the rider's wrist — but pleads a higher authority: the
+woman in 3B had just yanked its stop cord twice, and a bus with that
+mileage does not argue with a lady who dings like she means it. One
+sentence, 193 characters, inside the 1-280 character gate.
+
 ## Licence
 
 MIT — see `LICENSE`.
